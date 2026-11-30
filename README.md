@@ -48,3 +48,7 @@
 ## lab 9 (project backend)
 
 - https://github.com/gh-u14/js_labs_lab9_backend
+
+## lab 8-9 (project_1)
+
+- https://github.com/gh-u14/js_labs_project_1
