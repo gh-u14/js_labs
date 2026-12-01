@@ -41,14 +41,16 @@
 - [Анализ сложности алгоритмов](lab_7/complexity.md)
 - Обходы дерева: `node lab_7/traversals.js`
 
-## lab 8 (project frontend)
+## lab 8 (project_1 frontend)
 
 - https://github.com/gh-u14/js_labs_lab8_frontend
 
-## lab 9 (project backend)
+## lab 9 (project_1 backend)
 
 - https://github.com/gh-u14/js_labs_lab9_backend
 
 ## lab 8-9 (project_1)
 
+- [Отчет PDF](lab_8-9/REPORT.pdf)
+- [Отчет DOCX](lab_8-9/REPORT.docx)
 - https://github.com/gh-u14/js_labs_project_1
